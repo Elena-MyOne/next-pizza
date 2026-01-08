@@ -22,7 +22,8 @@ export default function RootLayout({
       <body
         className={`${geistMono.variable} antialiased`}
       >
-        {children}
+        <main className="min-h-screen"> {children}</main>
+       
       </body>
     </html>
   );
